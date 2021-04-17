@@ -11,7 +11,8 @@ If you want to create custom functionality for this plugin, please see [Developm
 ## Usage
 
 ### Task tree view
-Command `tj tree my-project`
+Command `tj tree my-project`. Show all tasks in `my-project` project with subprojects like a tree.
+Ignoring deleted tasks, show only pending and completed tasks with progress bar.
 
 ```
 Project: my-project [############------------------] 40.00%
