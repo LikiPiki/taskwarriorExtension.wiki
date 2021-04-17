@@ -1,8 +1,9 @@
-# Development
-
 **Table of contents**
+- [Plugins](#plugins)
+  - [Create new plugin](#create-new-plugin)
+  - [Plugin registration](#plugin-registration)
 
-
+# Plugins
 ## Create new plugin
 Plugins provide support to add new functionality. The first step, create a new plugin file in `internal/plugin` directory and declare a new Plugin type.
 ```go
