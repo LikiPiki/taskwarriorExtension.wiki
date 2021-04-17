@@ -19,7 +19,7 @@ Following commands:
 
 # Plugins
 ## Create new plugin
-Plugins provide support to add new functionality. The first step, create a new plugin file in `internal/plugin` directory and declare a new Plugin type.
+Plugins provide support to add new functionality. The first step, create a new plugin file in `internal/plugin/` directory and declare a new plugin. This is a simple plugin code example.
 ```go
 package plugin
 
