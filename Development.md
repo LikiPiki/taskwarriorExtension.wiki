@@ -31,14 +31,6 @@ type MyPlugin struct{
     task.TaskController
 }
 
-```
-
-To implement `MyPlugin` to `Plugin` interface use following command (install [goimpl](https://github.com/josharian/impl) first):
-```bash
-impl 't *MyPlugin' github.com/likipiki/tj/internal/plugin.Plugin
-```
-Or you can use this command output:
-```go
 // Initialize plugin
 func (p *MyPlugin) Init(tasks []taskwarrior.Task) {
         p.Tasks = tasks
