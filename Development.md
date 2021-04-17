@@ -39,29 +39,28 @@ impl 't *MyPlugin' github.com/likipiki/tj/internal/plugin.Plugin
 ```
 Or you can use this command output:
 ```go
-
 // Initialize plugin
-func (t *TreePlugin) Init(_ []taskwarrior.Task) {
-        panic("not implemented") // TODO: Implement
+func (p *MyPlugin) Init(tasks []taskwarrior.Task) {
+        p.Tasks = tasks
 }
 
 // Get plugin name
-func (t *TreePlugin) GetCommandName() string {
+func (p *MyPlugin) GetCommandName() string {
         panic("not implemented") // TODO: Implement
 }
 
 // Get short plugin description with params
-func (t *TreePlugin) GetDescription() string {
+func (p *MyPlugin) GetDescription() string {
         panic("not implemented") // TODO: Implement
 }
 
 // Parse plugin arguments
-func (t *TreePlugin) ParseArguments(args []string) bool {
+func (p *MyPlugin) ParseArguments(args []string) bool {
         panic("not implemented") // TODO: Implement
 }
 
 // Main plugin logic
-func (t *TreePlugin) Command() error {
+func (p *MyPlugin) Command() error {
         panic("not implemented") // TODO: Implement
 }
 ```
