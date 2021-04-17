@@ -37,7 +37,7 @@ To implement `MyPlugin` to `Plugin` interface use following command (install [go
 ```bash
 impl 't *MyPlugin' github.com/likipiki/tj/internal/plugin.Plugin
 ```
-Command output:
+Or you can use this command output:
 ```go
 
 // Initialize plugin
