@@ -28,7 +28,7 @@ import (
 )
 
 type MyPlugin struct{
-    task.TaskController
+        task.TaskController
 }
 
 // Initialize plugin
