@@ -1,7 +1,21 @@
 ## Table of contents
+- [Development-setup](#development-setup)
+  - [Building](#building)
 - [Plugins](#plugins)
   - [Create new plugin](#create-new-plugin)
   - [Plugin registration](#plugin-registration)
+
+# Development setup
+1. Fork my repo
+2. Clone forked repo to your `$GOPATH/src/github.com/username/repo-name`
+3. Create branch and checkout to it.
+4. Create a new feature
+
+## Building
+I use simple [`Makefile`](https://github.com/LikiPiki/taskwarriorExtension/blob/master/Makefile) to build, install and testing project.
+Following commands:
+- `make build`
+- `make install`
 
 # Plugins
 ## Create new plugin
@@ -60,7 +74,7 @@ This is simple `treePlugin` registration code snippet.
 ```go
 treePlugin := plugin.TreePlugin{}
 
-plugins := []plugin.Plugin{
+plugins := plugin.Plugins{
 	&treePlugin,
 }
 ``` 
