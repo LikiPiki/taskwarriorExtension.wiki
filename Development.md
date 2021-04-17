@@ -17,6 +17,9 @@ Following commands:
 - `make build`
 - `make install`
 
+## Notes
+- I use [`github.com/jubnzv/go-taskwarrior`](https://github.com/jubnzv/go-taskwarrior) library for extracting all tasks from taskwarrior.
+
 # Plugins
 ## Create new plugin
 Plugins provide support to add new functionality. The first step, create a new plugin file in `internal/plugin/` directory and declare a new plugin. This is a simple plugin code example.
@@ -28,6 +31,7 @@ import (
 )
 
 type MyPlugin struct{
+        // All task from taskwarrior
         task.TaskController
 }
 
