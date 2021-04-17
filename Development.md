@@ -55,7 +55,7 @@ func (t *TreePlugin) GetDescription() string {
         panic("not implemented") // TODO: Implement
 }
 
-// Parse plugin argumetns
+// Parse plugin arguments
 func (t *TreePlugin) ParseArguments(args []string) bool {
         panic("not implemented") // TODO: Implement
 }
