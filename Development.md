@@ -1,4 +1,4 @@
-**Table of contents**
+## Table of contents
 - [Plugins](#plugins)
   - [Create new plugin](#create-new-plugin)
   - [Plugin registration](#plugin-registration)
