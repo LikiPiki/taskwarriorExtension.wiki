@@ -22,6 +22,7 @@ I use simple [`Makefile`](https://github.com/LikiPiki/taskwarriorExtension/blob/
 Following commands:
 - `make build`
 - `make install`
+- `make test`
 
 ## Roadmap
 - [x] Adding tasks with context
