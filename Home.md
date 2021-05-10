@@ -1,6 +1,8 @@
 
 Welcome to the taskwarriorExtension wiki! This is a simple taskwarrior extension, which provides new functionality.
 
+**Table of contents**
+
 - [Development](#development)
 - [Installing from binary file](#installing-from-binary-file)
 - [Commands](#commands)
