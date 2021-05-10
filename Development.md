@@ -31,6 +31,7 @@ Following commands:
     - [x] Projects tasks tree view
     - [ ] Show only 2 numbers after dot in urgency
     - [ ] Sort task in tree view by urgency
+- [ ] Move fething tasks to Init function (Fetch task if need!)
 - [ ] Create usage GIF
 
 # Plugins
