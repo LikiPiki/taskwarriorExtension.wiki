@@ -27,10 +27,10 @@ Following commands:
 ## Roadmap
 - [x] Adding tasks with context
 - [x] Split task to smaller ones
-- [ ] `tree` command
+- [x] `tree` command
     - [x] Projects tasks tree view
-    - [ ] Show only 2 numbers after dot in urgency
-    - [ ] Sort task in tree view by urgency
+    - [x] Show only 2 numbers after dot in urgency
+    - [x] Sort task in tree view by urgency
 - [ ] Move fething tasks to Init function (Fetch task if need!)
 - [ ] Create usage GIF
 
